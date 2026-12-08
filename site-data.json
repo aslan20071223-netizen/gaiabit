@@ -1,0 +1,82 @@
+{
+  "site": {
+    "name": "NEXUS",
+    "title": "NEXUS｜電競遊戲平台",
+    "language": "zh-Hant",
+    "tagline": "你的電競世界，從這裡開始。",
+    "description": "探索遊戲、追蹤賽事、加入玩家社群。",
+    "theme": {
+      "background": "#080b16",
+      "accent": "#35e0d0",
+      "secondary": "#a78bfa"
+    }
+  },
+  "navigation": [
+    {
+      "label": "熱門遊戲",
+      "href": "#games"
+    },
+    {
+      "label": "賽事活動",
+      "href": "#events"
+    },
+    {
+      "label": "玩家社群",
+      "href": "#community"
+    }
+  ],
+  "games": [
+    {
+      "id": "tactical-arena",
+      "title": "戰術競技",
+      "genre": "戰術射擊",
+      "description": "講求團隊溝通、地圖理解與精準判斷。"
+    },
+    {
+      "id": "moba-legends",
+      "title": "策略對決",
+      "genre": "多人線上戰術",
+      "description": "選擇角色並與隊友合作掌握團戰節奏。"
+    },
+    {
+      "id": "racing-x",
+      "title": "極速賽道",
+      "genre": "競速運動",
+      "description": "挑戰反應、路線與操控技巧。"
+    }
+  ],
+  "events": [
+    {
+      "id": "community-day",
+      "title": "NEXUS 社群交流日",
+      "date": "2026-12-15",
+      "format": "線上交流"
+    },
+    {
+      "id": "winter-friendly",
+      "title": "冬季友誼賽",
+      "date": "2026-12-21",
+      "format": "團隊競技"
+    },
+    {
+      "id": "custom-room",
+      "title": "玩家自訂房交流賽",
+      "date": "2026-12-28",
+      "format": "社群對戰"
+    }
+  ],
+  "features": [
+    {
+      "title": "遊戲探索",
+      "description": "整理遊戲類型與特色。"
+    },
+    {
+      "title": "賽事追蹤",
+      "description": "集中查看活動公告與比賽資訊。"
+    },
+    {
+      "title": "玩家交流",
+      "description": "認識新朋友並尋找隊友。"
+    }
+  ]
+}
